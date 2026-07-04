@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h1>🧬 Sequence Analysis Result</h1>
+
+        <hr><br>
+
+        <p><strong>Sequence ID :</strong> {{ result.id }}</p>
+
+        <p><strong>Sequence Length :</strong> {{ result.length }}</p>
+
+        <br>
+
+        <label><strong>Sequence</strong></label>
+
+        <textarea rows="6" readonly>{{ result.sequence }}</textarea>
+
+        <br><br>
+
+        <h2>Nucleotide Count</h2>
+
+        <div class="result-row">
+            <span>Adenine (A)</span>
+            <strong>{{ result.A }}</strong>
+        </div>
+
+        <div class="result-row">
+            <span>Thymine (T)</span>
+            <strong>{{ result.T }}</strong>
+        </div>
+
+        <div class="result-row">
+            <span>Guanine (G)</span>
+            <strong>{{ result.G }}</strong>
+        </div>
+
+        <div class="result-row">
+            <span>Cytosine (C)</span>
+            <strong>{{ result.C }}</strong>
+        </div>
+
+        <div class="result-row">
+            <span>GC Content</span>
+            <strong>{{ result.gc }}%</strong>
+        </div>
+
+        <br>
+
+        <label><strong>Complement</strong></label>
+        <textarea rows="4" readonly>{{ result.complement }}</textarea>
+
+        <br><br>
+
+        <label><strong>Reverse Complement</strong></label>
+        <textarea rows="4" readonly>{{ result.reverse }}</textarea>
+
+        <br><br>
+
+        <label><strong>RNA</strong></label>
+        <textarea rows="4" readonly>{{ result.rna }}</textarea>
+
+        <br><br>
+
+        <label><strong>Protein</strong></label>
+        <textarea rows="4" readonly>{{ result.protein }}</textarea>
+
+        <br><br>
+
+        <a href="/sequence" class="btn">Analyze Another Sequence</a>
+
+    </div>
+
+</div>
+
+{% endblock %}

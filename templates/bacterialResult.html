@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>🦠 Identification Result</h1>
+
+    <div class="form-box">
+
+        <table class="result-table">
+
+            <tr>
+                <th>Rank</th>
+                <th>Bacteria</th>
+                <th>Score</th>
+                <th>Confidence</th>
+            </tr>
+
+            {% for bacteria in results %}
+
+            <tr>
+
+                <td>{{ loop.index }}</td>
+
+                <td>{{ bacteria.name }}</td>
+
+                <td>{{ bacteria.score }}/9</td>
+
+                <td>{{ bacteria.percentage }}%</td>
+
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+        <br>
+
+        <a href="/bacterial" class="btn">
+            Identify Another Sample
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

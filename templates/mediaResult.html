@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>🧪 {{ title }}</h1>
+
+    <div class="form-box">
+
+        <h3>Media Preparation Result</h3>
+
+        <p><strong>Final Volume :</strong> {{ volume }} mL</p>
+
+        <hr><br>
+
+        <table class="result-table">
+
+            <tr>
+                <th>Ingredient</th>
+                <th>Required Quantity (g)</th>
+            </tr>
+
+            {% for ingredient, quantity in result.items() %}
+
+            <tr>
+
+                <td>{{ ingredient }}</td>
+
+                <td>{{ quantity }}</td>
+
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+        <br>
+
+        <a href="/media" class="btn">
+            Calculate Again
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

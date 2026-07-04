@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>🔥 BLAST Results</h1>
+
+    <div class="form-box">
+
+        <table class="result-table">
+
+            <tr>
+                <th>Match</th>
+                <th>Identity</th>
+                <th>Coverage</th>
+                <th>Score</th>
+                <th>E-value</th>
+            </tr>
+
+            {% for hit in results %}
+
+            <tr>
+
+                <td>{{ hit.title }}</td>
+
+                <td>{{ hit.identity }}%</td>
+
+                <td>{{ hit.coverage }}%</td>
+
+                <td>{{ hit.score }}</td>
+
+                <td>{{ hit.evalue }}</td>
+
+            </tr>
+
+            {% endfor %}
+
+        </table>
+
+        <br>
+
+        <a href="/blast" class="btn">
+
+            Run Another BLAST
+
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

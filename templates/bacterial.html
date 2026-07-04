@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container">
+
+    <h1>🔬 Bacterial Identification</h1>
+
+    <form method="POST" class="form-box">
+
+        <label>Gram Stain</label>
+        <select name="gram" required>
+            <option value="">Select</option>
+            <option value="Positive">Positive</option>
+            <option value="Negative">Negative</option>
+        </select>
+
+        <label>Shape</label>
+        <select name="shape" required>
+            <option value="">Select</option>
+            <option value="Cocci">Cocci</option>
+            <option value="Rod">Rod</option>
+        </select>
+
+        <label>Arrangement</label>
+        <select name="arrangement" required>
+            <option value="">Select</option>
+            <option value="Single">Single</option>
+            <option value="Cluster">Cluster</option>
+            <option value="Chain">Chain</option>
+        </select>
+
+        <label>Indole</label>
+        <select name="indole" required>
+            <option value="">Select</option>
+            <option value="Positive">Positive</option>
+            <option value="Negative">Negative</option>
+        </select>
+
+        <label>Methyl Red (MR)</label>
+        <select name="mr" required>
+            <option value="">Select</option>
+            <option value="Positive">Positive</option>
+            <option value="Negative">Negative</option>
+        </select>
+
+        <label>Voges-Proskauer (VP)</label>
+        <select name="vp" required>
+            <option value="">Select</option>
+            <option value="Positive">Positive</option>
+            <option value="Negative">Negative</option>
+        </select>
+
+        <label>Citrate</label>
+        <select name="citrate" required>
+            <option value="">Select</option>
+            <option value="Positive">Positive</option>
+            <option value="Negative">Negative</option>
+        </select>
+
+        <label>Motility</label>
+        <select name="motility" required>
+            <option value="">Select</option>
+            <option value="Positive">Positive</option>
+            <option value="Negative">Negative</option>
+        </select>
+
+        <label>Catalase</label>
+        <select name="catalase" required>
+            <option value="">Select</option>
+            <option value="Positive">Positive</option>
+            <option value="Negative">Negative</option>
+        </select>
+
+        <button type="submit">
+            Identify Bacteria
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}
